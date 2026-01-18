@@ -1,16 +1,20 @@
-# diamond
+# MAALDE – Flutter UI Assessment
 
-A new Flutter project.
+## Candidate Details
+- **Name:** Sagar Sihare
+- **Mobile:** +91-9977720339
+- **Email:** sagarsihare83@gmail.com
 
-## Getting Started
+## Project Description
+Flutter UI layout implementation based on the provided reference video.  
+The focus is on layout structure, spacing, alignment, and component hierarchy.
 
-This project is a starting point for a Flutter application.
+## Features
+- Grid-based layout
+- Row-aware dropdown interaction
+- Clean and responsive UI
+- Static data (no backend or API)
 
-A few resources to get you started if this is your first Flutter project:
-
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Tech Stack
+- Flutter
+- Dart
